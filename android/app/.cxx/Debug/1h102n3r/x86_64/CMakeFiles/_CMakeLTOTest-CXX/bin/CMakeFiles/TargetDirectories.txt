@@ -1,0 +1,4 @@
+D:/reactproject/firstapp/android/app/.cxx/Debug/1h102n3r/x86_64/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/foo.dir
+D:/reactproject/firstapp/android/app/.cxx/Debug/1h102n3r/x86_64/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/boo.dir
+D:/reactproject/firstapp/android/app/.cxx/Debug/1h102n3r/x86_64/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/edit_cache.dir
+D:/reactproject/firstapp/android/app/.cxx/Debug/1h102n3r/x86_64/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/rebuild_cache.dir
