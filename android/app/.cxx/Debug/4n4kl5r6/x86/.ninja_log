@@ -1,0 +1,20 @@
+# ninja log v5
+5	73	0	D:/reactproject/proapp/android/app/.cxx/Debug/4n4kl5r6/x86/CMakeFiles/cmake.verify_globs	236ee2d96f118a19
+81	7017	7922753531444764	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/745ab6b834d87dd61e4062fc37e95054/source/codegen/jni/react/renderer/components/safeareacontext/States.cpp.o	dc06864aa52f59f4
+57	8000	7922753541320589	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/33b669617f13587f69cf33455606ccd8/codegen/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o	71e8e075bf51e4cc
+94	9448	7922753555772085	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/5628ca9c6df49653bb791c38849d75b7/android/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o	10476fd4468aab9f
+13	10515	7922753566464509	CMakeFiles/appmodules.dir/OnLoad.cpp.o	dd12f5f38d9cfd36
+23	10695	7922753568295264	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/0e548551e398ac396c5862fa2065e945/cpp/react/renderer/components/safeareacontext/RNCSafeAreaViewState.cpp.o	e8d3326f2fdd3fe
+109	11215	7922753573477480	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/745ab6b834d87dd61e4062fc37e95054/source/codegen/jni/react/renderer/components/safeareacontext/ShadowNodes.cpp.o	cce39f56b8d2762a
+69	11611	7922753577307854	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/745ab6b834d87dd61e4062fc37e95054/source/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o	76c705c2e70c880f
+44	12545	7922753586662825	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/c37c21e7378f06209ffbe26f18880711/jni/react/renderer/components/safeareacontext/ComponentDescriptors.cpp.o	57f87ab80341243a
+33	12857	7922753589874015	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/0e548551e398ac396c5862fa2065e945/cpp/react/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o	1fe43493c6ad61b3
+12858	13130	7922753592688166	D:/reactproject/proapp/android/app/build/intermediates/cxx/Debug/4n4kl5r6/obj/x86/libreact_codegen_safeareacontext.so	e6d6d31018081ff2
+4	14028	7922753601534207	CMakeFiles/appmodules.dir/D_/reactproject/proapp/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	67997fd188affc6a
+14029	14214	7922753603650326	D:/reactproject/proapp/android/app/build/intermediates/cxx/Debug/4n4kl5r6/obj/x86/libappmodules.so	938792a4bfc4ab7
+13	73	0	D:/reactproject/proapp/android/app/.cxx/Debug/4n4kl5r6/x86/CMakeFiles/cmake.verify_globs	236ee2d96f118a19
+5	78	0	D:/reactproject/proapp/android/app/.cxx/Debug/4n4kl5r6/x86/CMakeFiles/cmake.verify_globs	236ee2d96f118a19
+7	105	0	D:/reactproject/proapp/android/app/.cxx/Debug/4n4kl5r6/x86/CMakeFiles/cmake.verify_globs	236ee2d96f118a19
+4	54	0	D:/reactproject/proapp/android/app/.cxx/Debug/4n4kl5r6/x86/CMakeFiles/cmake.verify_globs	236ee2d96f118a19
+5	46	0	D:/reactproject/proapp/android/app/.cxx/Debug/4n4kl5r6/x86/CMakeFiles/cmake.verify_globs	236ee2d96f118a19
+5	43	0	D:/reactproject/proapp/android/app/.cxx/Debug/4n4kl5r6/x86/CMakeFiles/cmake.verify_globs	236ee2d96f118a19

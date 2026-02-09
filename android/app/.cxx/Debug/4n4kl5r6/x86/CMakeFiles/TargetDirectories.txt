@@ -1,0 +1,6 @@
+D:/reactproject/proapp/android/app/.cxx/Debug/4n4kl5r6/x86/CMakeFiles/appmodules.dir
+D:/reactproject/proapp/android/app/.cxx/Debug/4n4kl5r6/x86/CMakeFiles/edit_cache.dir
+D:/reactproject/proapp/android/app/.cxx/Debug/4n4kl5r6/x86/CMakeFiles/rebuild_cache.dir
+D:/reactproject/proapp/android/app/.cxx/Debug/4n4kl5r6/x86/safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir
+D:/reactproject/proapp/android/app/.cxx/Debug/4n4kl5r6/x86/safeareacontext_autolinked_build/CMakeFiles/edit_cache.dir
+D:/reactproject/proapp/android/app/.cxx/Debug/4n4kl5r6/x86/safeareacontext_autolinked_build/CMakeFiles/rebuild_cache.dir
