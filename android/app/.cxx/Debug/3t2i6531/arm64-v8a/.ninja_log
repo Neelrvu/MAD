@@ -1,0 +1,15 @@
+# ninja log v5
+18	315	0	D:/reactproject/flexdark/android/app/.cxx/Debug/3t2i6531/arm64-v8a/CMakeFiles/cmake.verify_globs	afbc13db2f909af2
+391	45865	7926456718004030	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/5a4b9cd6f376d6eb460a6d8a277600da/codegen/jni/react/renderer/components/safeareacontext/States.cpp.o	3a53eed18f8cad34
+92	47565	7926456733780153	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/6a484670d06fc6e1e2a4ce4075c59c11/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o	42176641c0ae2996
+417	49353	7926456752320649	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/97841af30f8b5e4bc8281c50340744eb/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o	39586f6b8ef8b17c
+29	53122	7926456790201708	CMakeFiles/appmodules.dir/OnLoad.cpp.o	ac51120bb9a3d545
+51	65814	7926456917485965	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/444bdeaf08dff0f1dae11c35bd39cb51/react/renderer/components/safeareacontext/RNCSafeAreaViewState.cpp.o	3e539a80f10872d9
+355	66938	7926456928635069	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/6a484670d06fc6e1e2a4ce4075c59c11/jni/react/renderer/components/safeareacontext/ShadowNodes.cpp.o	eb3f2bed905b1e16
+131	68327	7926456942318064	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/5a4b9cd6f376d6eb460a6d8a277600da/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o	64e21a12eaeac83f
+156	70776	7926456966912542	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/f75a51777905d3423419233e129f9227/react/renderer/components/safeareacontext/ComponentDescriptors.cpp.o	bc4acce7e7be2278
+72	73081	7926456989681437	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/e64a9dba589a6997fc1b6347e3d34479/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o	2119f08a6406c179
+6	73585	7926456994467580	CMakeFiles/appmodules.dir/D_/reactproject/flexdark/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	8f451e8f61137b7c
+73087	73790	7926456996462845	D:/reactproject/flexdark/android/app/build/intermediates/cxx/Debug/3t2i6531/obj/arm64-v8a/libreact_codegen_safeareacontext.so	29efddade6e45e9f
+73791	74330	7926457002730801	D:/reactproject/flexdark/android/app/build/intermediates/cxx/Debug/3t2i6531/obj/arm64-v8a/libappmodules.so	57195c5173a46508
+14	99	0	D:/reactproject/flexdark/android/app/.cxx/Debug/3t2i6531/arm64-v8a/CMakeFiles/cmake.verify_globs	afbc13db2f909af2
