@@ -1,0 +1,17 @@
+# ninja log v5
+7	87	0	D:/reactproject/flexapp/android/app/.cxx/Debug/705d445s/x86_64/CMakeFiles/cmake.verify_globs	951902b372364e5b
+80	6988	7925773838015351	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/9076e9038557d1fe32a39c5f70e3374e/source/codegen/jni/react/renderer/components/safeareacontext/States.cpp.o	a8e659807f837a59
+53	8891	7925773856785202	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/9605f16cd5bafb1d4cd4980a7759fcd9/codegen/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o	74daa22e09989376
+103	10449	7925773870284438	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/703f4250fe21bf672151bff65e788c49/android/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o	e30b89f88ac48679
+92	11914	7925773886039557	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/9605f16cd5bafb1d4cd4980a7759fcd9/codegen/jni/react/renderer/components/safeareacontext/ShadowNodes.cpp.o	a573614e5dfd5f08
+21	11937	7925773887493442	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/d568db7d67d98cb3fd2aad6837a6c29b/cpp/react/renderer/components/safeareacontext/RNCSafeAreaViewState.cpp.o	c94a858b9283629c
+12	12192	7925773890223735	CMakeFiles/appmodules.dir/OnLoad.cpp.o	34c6c1b6fd29282f
+42	12692	7925773895249992	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/9076e9038557d1fe32a39c5f70e3374e/source/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o	b0fce852cdcb64ea
+68	14042	7925773908798698	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/6e26538045078c58bf7f48b7390b3579/jni/react/renderer/components/safeareacontext/ComponentDescriptors.cpp.o	6d611ce7ef2f6690
+31	15256	7925773920982579	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/595b3304a3d63696af968feee1951418/react/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o	a768ce7a88457890
+3	15555	7925773923777090	CMakeFiles/appmodules.dir/D_/reactproject/flexapp/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	1273027a5b799476
+15257	15588	7925773924351710	D:/reactproject/flexapp/android/app/build/intermediates/cxx/Debug/705d445s/obj/x86_64/libreact_codegen_safeareacontext.so	ed0d0f52e88af672
+15589	15849	7925773927109183	D:/reactproject/flexapp/android/app/build/intermediates/cxx/Debug/705d445s/obj/x86_64/libappmodules.so	8fc2ef90221134f0
+6	55	0	D:/reactproject/flexapp/android/app/.cxx/Debug/705d445s/x86_64/CMakeFiles/cmake.verify_globs	951902b372364e5b
+6	57	0	D:/reactproject/flexapp/android/app/.cxx/Debug/705d445s/x86_64/CMakeFiles/cmake.verify_globs	951902b372364e5b
+4	71	0	D:/reactproject/flexapp/android/app/.cxx/Debug/705d445s/x86_64/CMakeFiles/cmake.verify_globs	951902b372364e5b
